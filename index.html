@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PixelBench — Comparatifs Hardware, Configs PC & Gaming</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">Pixel<span>Bench</span></a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+            <nav class="nav-links" id="navLinks">
+                <a href="#categories">Composants</a>
+                <a href="#configs">Configs PC</a>
+                <a href="#guides">Guides</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <span class="badge">Hardware • Benchmarks • Gaming</span>
+            <h1>Construis le PC gamer idéal au meilleur prix</h1>
+            <p>Comparatifs indépendants de cartes graphiques, processeurs et configurations PC complètes optimisées pour chaque budget.</p>
+            <div class="hero-buttons">
+                <a href="#configs" class="btn btn-primary">Voir les configs PC</a>
+                <a href="#categories" class="btn btn-secondary">Explorer les composants</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="categories" class="section">
+        <div class="container">
+            <h2 class="section-title">Catégories de composants</h2>
+            <p class="section-subtitle">Sélectionne un composant pour découvrir nos futurs comparatifs et benchmarks.</p>
+            
+            <div class="grid-categories">
+                <div class="card category-card">
+                    <div class="icon">🎮</div>
+                    <h3>Cartes Graphiques (GPU)</h3>
+                    <p>Performances en 1080p, 1440p et 4K, Ray Tracing et rapport FPS/euro.</p>
+                </div>
+                <div class="card category-card">
+                    <div class="icon">🧠</div>
+                    <h3>Processeurs (CPU)</h3>
+                    <p>Comparatifs gaming et applicatif entre AMD Ryzen et Intel Core.</p>
+                </div>
+                <div class="card category-card">
+                    <div class="icon">⚡</div>
+                    <h3>Mémoire RAM & SSD</h3>
+                    <p>Fréquences DDR5 optimales et stockage NVMe ultra-rapide.</p>
+                </div>
+                <div class="card category-card">
+                    <div class="icon">❄️</div>
+                    <h3>Boîtiers & Refroidissement</h3>
+                    <p>Airflow, watercooling AIO et silence en pleine charge.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="configs" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Exemples de configurations PC</h2>
+            <p class="section-subtitle">Des bases équilibrées prêtes à être personnalisées (liens marchands bientôt disponibles).</p>
+
+            <div class="grid-configs">
+                <div class="card config-card">
+                    <div class="config-header">
+                        <span class="tag">1080p Ultra</span>
+                        <h3>Config Essentielle</h3>
+                        <div class="price">~ 950 €</div>
+                    </div>
+                    <ul class="specs-list">
+                        <li><strong>CPU :</strong> Ryzen 5 7600</li>
+                        <li><strong>GPU :</strong> Radeon RX 7600 XT / RTX 4060</li>
+                        <li><strong>RAM :</strong> 32 Go DDR5 6000 MHz</li>
+                        <li><strong>SSD :</strong> 1 To NVMe Gen4</li>
+                    </ul>
+                    <button class="btn btn-outline btn-full">Bientôt disponible</button>
+                </div>
+
+                <div class="card config-card featured">
+                    <div class="popular-badge">Meilleur rapport perf/prix</div>
+                    <div class="config-header">
+                        <span class="tag">1440p Haute Fréquence</span>
+                        <h3>Config Performance</h3>
+                        <div class="price">~ 1 550 €</div>
+                    </div>
+                    <ul class="specs-list">
+                        <li><strong>CPU :</strong> Ryzen 7 7800X3D</li>
+                        <li><strong>GPU :</strong> Radeon RX 7800 XT / RTX 4070 Super</li>
+                        <li><strong>RAM :</strong> 32 Go DDR5 6000 MHz CL30</li>
+                        <li><strong>SSD :</strong> 2 To NVMe Gen4</li>
+                    </ul>
+                    <button class="btn btn-primary btn-full">Bientôt disponible</button>
+                </div>
+
+                <div class="card config-card">
+                    <div class="config-header">
+                        <span class="tag">4K Sans Compromis</span>
+                        <h3>Config Extrême</h3>
+                        <div class="price">~ 2 600 €</div>
+                    </div>
+                    <ul class="specs-list">
+                        <li><strong>CPU :</strong> Ryzen 7 9800X3D</li>
+                        <li><strong>GPU :</strong> GeForce RTX 4080 Super / RTX 5080</li>
+                        <li><strong>RAM :</strong> 32 Go DDR5 6000 MHz CL30</li>
+                        <li><strong>SSD :</strong> 2 To NVMe Gen4 haute vitesse</li>
+                    </ul>
+                    <button class="btn btn-outline btn-full">Bientôt disponible</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="guides" class="section">
+        <div class="container">
+            <h2 class="section-title">Guides & Conseils Hardware</h2>
+            <p class="section-subtitle">Nos prochains dossiers pour éviter les erreurs de compatibilité.</p>
+
+            <div class="grid-guides">
+                <article class="card guide-card">
+                    <span class="guide-tag">Guide d'achat</span>
+                    <h3>Comment choisir sa carte graphique en 2026 ?</h3>
+                    <p>VRAM, DLSS, FSR et définition d'écran : tous les critères pour ne pas surpayer.</p>
+                </article>
+                <article class="card guide-card">
+                    <span class="guide-tag">Tutoriel</span>
+                    <h3>Monter son PC gamer soi-même étape par étape</h3>
+                    <p>De l'installation du processeur jusqu'au premier démarrage et réglages BIOS.</p>
+                </article>
+                <article class="card guide-card">
+                    <span class="guide-tag">Optimisation</span>
+                    <h3>Comprendre le bottleneck (goulot d'étranglement)</h3>
+                    <p>Comment équilibrer parfaitement son couple processeur + carte graphique.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#" class="logo">Pixel<span>Bench</span></a>
+                <p>Le guide indépendant du hardware PC et du gaming.</p>
+            </div>
+            <p class="affiliate-note">Transparence : certains liens sur ce site seront des liens affiliés permettant de financer nos tests sans coût supplémentaire pour vous.</p>
+            <p class="copyright">© 2026 PixelBench. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
