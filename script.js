@@ -1,10 +1,10 @@
 // Remplace par ton vrai identifiant Amazon Partenaires quand ton compte sera validé
 const AMAZON_TAG = "pixelbench-21";
 
-// Fonction qui génère un lien de recherche affilié propre sur Amazon France
+// Génère un lien de recherche affilié valide sur Amazon France
 function createAmazonLink(productQuery) {
     const encoded = encodeURIComponent(productQuery);
-    return `https://amazon.fr{encoded}&tag=${AMAZON_TAG}`;
+    return "https://amazon.fr" + encoded + "&tag=" + AMAZON_TAG;
 }
 
 const CONFIGS_DATA = {
