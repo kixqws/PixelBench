@@ -8,7 +8,6 @@
     <meta name="keywords" content="comparatif carte graphique, config pc gamer, benchmark gpu cpu, hardware pc, guide achat pc">
     <meta name="robots" content="index, follow">
     
-    <!-- Balises Open Graph (partage réseaux sociaux & Discord) -->
     <meta property="og:title" content="PixelBench — Comparatifs Hardware & Configs PC">
     <meta property="og:description" content="Construis le PC gamer idéal au meilleur prix grâce à nos comparatifs et guides indépendants.">
     <meta property="og:type" content="website">
@@ -73,8 +72,8 @@
 
     <section id="configs" class="section section-alt">
         <div class="container">
-            <h2 class="section-title">Exemples de configurations PC</h2>
-            <p class="section-subtitle">Des bases équilibrées prêtes à être personnalisées (liens marchands bientôt disponibles).</p>
+            <h2 class="section-title">Configurations PC recommandées</h2>
+            <p class="section-subtitle">Clique sur une configuration pour afficher la liste complète des composants et vérifier les meilleurs prix en ligne.</p>
 
             <div class="grid-configs">
                 <div class="card config-card">
@@ -84,12 +83,12 @@
                         <div class="price">~ 950 €</div>
                     </div>
                     <ul class="specs-list">
-                        <li><strong>CPU :</strong> Ryzen 5 7600</li>
+                        <li><strong>CPU :</strong> AMD Ryzen 5 7600</li>
                         <li><strong>GPU :</strong> Radeon RX 7600 XT / RTX 4060</li>
                         <li><strong>RAM :</strong> 32 Go DDR5 6000 MHz</li>
                         <li><strong>SSD :</strong> 1 To NVMe Gen4</li>
                     </ul>
-                    <button class="btn btn-outline btn-full">Bientôt disponible</button>
+                    <button class="btn btn-secondary btn-full open-config-btn" data-config="essentielle">Voir le détail & les prix</button>
                 </div>
 
                 <div class="card config-card featured">
@@ -100,12 +99,12 @@
                         <div class="price">~ 1 550 €</div>
                     </div>
                     <ul class="specs-list">
-                        <li><strong>CPU :</strong> Ryzen 7 7800X3D</li>
+                        <li><strong>CPU :</strong> AMD Ryzen 7 7800X3D</li>
                         <li><strong>GPU :</strong> Radeon RX 7800 XT / RTX 4070 Super</li>
                         <li><strong>RAM :</strong> 32 Go DDR5 6000 MHz CL30</li>
                         <li><strong>SSD :</strong> 2 To NVMe Gen4</li>
                     </ul>
-                    <button class="btn btn-primary btn-full">Bientôt disponible</button>
+                    <button class="btn btn-primary btn-full open-config-btn" data-config="performance">Voir le détail & les prix</button>
                 </div>
 
                 <div class="card config-card">
@@ -115,12 +114,12 @@
                         <div class="price">~ 2 600 €</div>
                     </div>
                     <ul class="specs-list">
-                        <li><strong>CPU :</strong> Ryzen 7 9800X3D</li>
+                        <li><strong>CPU :</strong> AMD Ryzen 7 9800X3D</li>
                         <li><strong>GPU :</strong> GeForce RTX 4080 Super / RTX 5080</li>
                         <li><strong>RAM :</strong> 32 Go DDR5 6000 MHz CL30</li>
                         <li><strong>SSD :</strong> 2 To NVMe Gen4 haute vitesse</li>
                     </ul>
-                    <button class="btn btn-outline btn-full">Bientôt disponible</button>
+                    <button class="btn btn-secondary btn-full open-config-btn" data-config="extreme">Voir le détail & les prix</button>
                 </div>
             </div>
         </div>
@@ -152,13 +151,22 @@
         </div>
     </section>
 
+    <!-- Fenêtre modale détail des configs + liens affiliés -->
+    <div id="configModal" class="modal" aria-hidden="true">
+        <div class="modal-backdrop" id="modalBackdrop"></div>
+        <div class="modal-dialog">
+            <button class="modal-close" id="modalClose" aria-label="Fermer">✕</button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
     <footer class="footer">
         <div class="container footer-content">
             <div class="footer-brand">
                 <a href="index.html" class="logo">Pixel<span>Bench</span></a>
                 <p>Le guide indépendant du hardware PC et du gaming.</p>
             </div>
-            <p class="affiliate-note">Transparence : certains liens sur ce site seront des liens affiliés permettant de financer nos tests sans coût supplémentaire pour vous.</p>
+            <p class="affiliate-note">Transparence : En tant que Partenaire Amazon et affilié auprès de marchands hardware, PixelBench réalise un bénéfice sur les achats remplissant les conditions requises, sans aucun surcoût pour vous.</p>
             <p class="copyright">© 2026 PixelBench. Tous droits réservés.</p>
         </div>
     </footer>
