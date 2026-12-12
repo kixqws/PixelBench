@@ -3,11 +3,11 @@ const AMAZON_TAG = "pixelbench-21";
 
 // Génère un lien de recherche affilié valide sur Amazon France
 function createAmazonLink(productQuery) {
-    const url = new URL("https://amazon.fr");
-    url.searchParams.set("k", productQuery);
-    url.searchParams.set("tag", AMAZON_TAG);
-    return url.toString();
+    const encoded = encodeURIComponent(productQuery);
+    const parts = ["https:", "", "www.amazon.fr", "s?k=" + encoded + "&tag=" + AMAZON_TAG];
+    return parts.join("/");
 }
+
 
 const CONFIGS_DATA = {
     essentielle: {
@@ -122,5 +122,3 @@ document.addEventListener("DOMContentLoaded", () => {
     if (modalClose) modalClose.addEventListener("click", closeModal);
     if (modalBackdrop) modalBackdrop.addEventListener("click", closeModal);
 });
-
-

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comparateur Hardware (GPU, CPU, RAM, SSD) — PixelBench</title>
+    <meta name="description" content="Compare toutes les statistiques des cartes graphiques, processeurs, RAM, SSD, cartes mères et alimentations face à face sur PixelBench.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">Pixel<span>Bench</span></a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+            <nav class="nav-links" id="navLinks">
+                <a href="comparateur.html" style="color: var(--accent);">Comparateur</a>
+                <a href="index.html#configs">Configs PC</a>
+                <a href="index.html#guides">Guides</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" style="padding: 3.5rem 0 2.5rem;">
+        <div class="container">
+            <span class="badge">Outil Interactif • Toutes les Stats</span>
+            <h1>Comparateur Universel Hardware</h1>
+            <p>Sélectionne une catégorie et choisis librement deux composants pour comparer toutes leurs fiches techniques, scores et prix.</p>
+        </div>
+    </section>
+
+    <section class="section" style="padding-top: 1rem;">
+        <div class="container">
+            <div class="comp-tabs" id="categoryTabs">
+                <button class="comp-tab active" data-cat="gpu">🎮 Cartes Graphiques (GPU)</button>
+                <button class="comp-tab" data-cat="cpu">🧠 Processeurs (CPU)</button>
+                <button class="comp-tab" data-cat="ram">⚡ Mémoire RAM</button>
+                <button class="comp-tab" data-cat="ssd">💾 Stockage SSD</button>
+                <button class="comp-tab" data-cat="mobo">🔌 Cartes Mères</button>
+                <button class="comp-tab" data-cat="psu">🔋 Alimentations</button>
+            </div>
+
+            <div class="comp-selectors card">
+                <div class="selector-box">
+                    <label for="selectCompA">Composant A</label>
+                    <select id="selectCompA" class="comp-select"></select>
+                </div>
+                <div class="vs-badge">VS</div>
+                <div class="selector-box">
+                    <label for="selectCompB">Composant B</label>
+                    <select id="selectCompB" class="comp-select"></select>
+                </div>
+            </div>
+
+            <div id="comparisonResult" class="comp-result-wrapper"></div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">Pixel<span>Bench</span></a>
+                <p>Comparatifs indépendants de matériel PC & Gaming.</p>
+            </div>
+            <p class="affiliate-note">En tant que Partenaire Amazon, PixelBench réalise un bénéfice sur les achats remplissant les conditions requises.</p>
+            <p class="copyright">© 2026 PixelBench. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="comparateur.js"></script>
+</body>
+</html>
