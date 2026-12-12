@@ -4,7 +4,7 @@ const AMAZON_TAG = "pixelbench-21";
 // Génère un lien de recherche affilié valide sur Amazon France
 function createAmazonLink(productQuery) {
     const encoded = encodeURIComponent(productQuery);
-    return "https://amazon.fr" + encoded + "&tag=" + AMAZON_TAG;
+    return `https://amazon.fr{encoded}&tag=${AMAZON_TAG}`;
 }
 
 const CONFIGS_DATA = {
@@ -79,7 +79,7 @@ document.addEventListener("DOMContentLoaded", () => {
         btn.addEventListener("click", () => {
             const configKey = btn.getAttribute("data-config");
             const data = CONFIGS_DATA[configKey];
-            if (!data) return;
+            if (!data || !modal || !modalBody) return;
 
             const partsHtml = data.parts.map(part => `
                 <div class="part-row">
@@ -112,6 +112,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     function closeModal() {
+        if (!modal) return;
         modal.classList.remove("active");
         modal.setAttribute("aria-hidden", "true");
     }
@@ -119,3 +120,4 @@ document.addEventListener("DOMContentLoaded", () => {
     if (modalClose) modalClose.addEventListener("click", closeModal);
     if (modalBackdrop) modalBackdrop.addEventListener("click", closeModal);
 });
+
