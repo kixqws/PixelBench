@@ -4,7 +4,9 @@ const AMAZON_TAG = "pixelbench-21";
 // Génère un lien de recherche affilié valide sur Amazon France
 function createAmazonLink(productQuery) {
     const encoded = encodeURIComponent(productQuery);
-    return `https://amazon.fr{encoded}&tag=${AMAZON_TAG}`;
+    const domain = "https://amazon.fr";
+    const path = "/s?k=";
+    return domain + path + encoded + "&tag=" + AMAZON_TAG;
 }
 
 const CONFIGS_DATA = {
